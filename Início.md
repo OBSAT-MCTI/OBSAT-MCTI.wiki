@@ -1,0 +1,1 @@
+Seja bem-vinda(o) à Wiki da Olimpíada Brasileira de Satélites MCTI
