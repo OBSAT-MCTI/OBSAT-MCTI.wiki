@@ -73,7 +73,9 @@ na pasta toolbox, editar o esp32.xml:
 (sobre placa, inserir o bloco desejado no toolbox desejado, por exemplo: toolbox_esp32.xml)
 
 
-5. carregar e testar
+5. carregar e testar 
+acessar o arquivo ui/index.html no navegador web, a partir da pasta instalada
+
 (no modo offline, rodar "make offline" na pasta onde o BIPES foi baixado
 
 
