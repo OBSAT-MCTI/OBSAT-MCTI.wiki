@@ -20,6 +20,8 @@ https://www.dropbox.com/s/m4doz0psj26k3hc/blocks.png
 
 ![](https://www.dropbox.com/s/m4doz0psj26k3hc/blocks.png)
 
+![](https://www.dropbox.com/s/m4doz0psj26k3hc/blocks.png)
+
 Após criar o bloco no block-factory, copiar o trecho gerado acima e colar nos arquivos do passo 4 - em seu fork
 
 4. Para criar blocos no BIPES, editar 3 arquivos:
