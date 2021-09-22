@@ -18,9 +18,9 @@ Selecionar definition: JavaScript e gerador Python
 
 https://www.dropbox.com/s/m4doz0psj26k3hc/blocks.png
 
-![](https://www.dropbox.com/s/m4doz0psj26k3hc/blocks.png)
+![](https://uc6bcad7a7858c8f842046f5170c.previews.dropboxusercontent.com/p/thumb/ABSRsdYeo1akkZuRCsEPOd2kRdXeGzBpM4_8TtgfS-guldeLq0SmLOdB1YqEQyGw7yhIcfmza0l6FKZ0kztOwLyN9g-Ht_cDGKTHgT6i4PxnRkL-1YrNDEqDAse0qmbeRF1l3GP4wzWADXJTdWNHqSrlFPFKVCe5-t2YYCmQE1uNk8kvFZFPucmXAqYTq4_kqLvPOqQVevyPoDH5WurrJjsfuOJz-cXxmcSK8ZSH3gxbr-pdZUPvp6hmgu2Meb2XT9LhdlV5k4Q7VI_UhkpZVkkRdBWKtSPjVrR-WtLFjPwn054Dta836HEstKXxZ4bwa0JP6eo04KOJWwstRM3z33VBDBaOeDCRQ-NWNFkthRr2YZnt2tpBCLhd4ECIlusXUICQyXx5JUk0qDhEIQBN5fNA/p.png?fv_content=true&size_mode=5)
 
-![](https://www.dropbox.com/s/m4doz0psj26k3hc/blocks.png)
+)
 
 Após criar o bloco no block-factory, copiar o trecho gerado acima e colar nos arquivos do passo 4 - em seu fork
 
