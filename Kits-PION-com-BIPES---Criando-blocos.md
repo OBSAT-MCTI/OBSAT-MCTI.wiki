@@ -2,7 +2,7 @@
 <br>a. Baixar MicroPython para ESP32:
 https://micropython.org/download/esp32
 <br>b. Gravar a partir deste site: 
-https://github.com/adafruit/Adafruit_WebSerial_ESPTool
+https://github.com/adafruit/Adafruit_WebSerial_ESPTool na porta 0x1000
 
 2. Para criar blocos, verificar pino do sensor/atuador
 https://github.com/pion-labs/pion-educational-kits/wiki/Hardware-CanSat
