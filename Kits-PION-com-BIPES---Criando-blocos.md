@@ -1,7 +1,6 @@
 1. Instalar o MicroPython no kit:
 a. Baixar MicroPython para ESP32:
 https://micropython.org/download/esp32
-
 b. Gravar a partir deste site: 
 https://github.com/adafruit/Adafruit_WebSerial_ESPTool
 
